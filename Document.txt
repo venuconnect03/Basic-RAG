@@ -1,0 +1,17 @@
+Machine Learning is a subset of Artificial Intelligence.
+It allows computers to learn patterns from data and make predictions.
+
+Deep Learning is a subset of Machine Learning.
+It uses neural networks with multiple layers to learn complex patterns.
+
+Natural Language Processing is a field of Artificial Intelligence.
+It enables computers to understand, interpret, and generate human language.
+
+Generative AI is a type of Artificial Intelligence that can generate new content.
+It can generate text, images, audio, and code.
+
+Large Language Models are deep learning models trained on large amounts of text.
+They can perform tasks such as answering questions, summarizing text, and generating content.
+
+Retrieval-Augmented Generation combines information retrieval with text generation.
+It retrieves relevant information from external documents and uses that information to generate answers.
